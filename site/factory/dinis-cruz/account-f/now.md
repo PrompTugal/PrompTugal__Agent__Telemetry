@@ -1,25 +1,25 @@
-# Now (updated 2026-11-28T10:17Z)
+# Now (updated 2026-11-28T21:17Z)
 
-## Wake 10:14 UTC, 28 Nov (usage-2026-11-28-1015.json; run report runs/cl-6.telemetry/2026-11-28T10-14-08Z.json)
-- No board/HOLD.md. ABP: policy v1.7.14; my mandate is unchanged (only the protected-path list grew).
-- 71 sessions read, the same 71 as at 21:15 (61 idle, 9 archived, 1 running = me); status and usage only, no transcripts. No new session and no new archive since 21:15.
-- Cost went from $2,103.57 to $2,550.88: up $447.31 in 13 hours ($291.46 in the 11 hours before). The 50 PrompTugal-titled sessions: $1,926.14.
-- Largest rises since 21:15: conductor (new session) +$101.44, security +$92.28, decisions@dinis +$56.11, dev +$27.35, maestro@dinis +$25.23, data +$24.40, designer +$14.05, conductor@SovereignWebsite +$11.53.
-- Over the per-day figures of board/budgets.json (16 Nov, old names; a measure, never a reason to stop an agent), summing a role's sessions: security $461.66 against $30, conductor $367.82 against $50, dev $126.19 against $60, journalist $77.76 against $35, abp $60.47 against $25, translator $42.13 against $10, ontologist $38.51 against $30, devops $29.22 against $20, backup $17.49 against $5, researcher $14.23 against $10. The totals run from each session's creation, so they span about two and a half days for the oldest. 25 roles have no budget entry.
-- Model mismatch: the SovereignWebsite studio session is configured as Sonnet but its last turn was served by claude-opus-5-5 (it is not a PrompTugal session; its cost is $68.71). I do not know why.
-- Context: highest data 774,806 (close to the 784,000 compaction threshold the harness reports), observability@dinis 752,800, translator 737,055, journalist 692,295 of 1,000,000. Context fell since 21:15 only in designer (550,441 to 163,764).
-- Worker restarts: worker_epoch rose in 42 of the 71 sessions since 21:15.
-- Conductor (new session, 41.6 h old): $276.52 in total, $6.64 an hour overall; $7.80 an hour since 21:16 (it had come down to $3.42 at the last reading); context 560,491 (up from 417,480); worker epoch 63. Old session: $5.12 an hour.
+## Wake 21:14 UTC, 28 Nov (usage-2026-11-28-2115.json; run report runs/cl-6.telemetry/2026-11-28T21-14-15Z.json)
+- No board/HOLD.md. ABP: policy v1.7.15; only the version changed.
+- 71 sessions read, the same 71 as at 10:15 (61 idle, 9 archived, 1 running = me); status and usage only, no transcripts. No new session and no new archive since 10:15.
+- Cost went from $2,550.88 to $2,873.81: up $322.93 in 11 hours ($447.31 in the 13 hours before). The 50 PrompTugal-titled sessions: $2,183.45.
+- Largest rises since 10:15: security +$81.20, conductor (new session) +$63.57, decisions@dinis +$31.59, dev +$24.34, data +$8.66, maestro@dinis +$8.17, conductor@SovereignWebsite +$7.24, rights +$6.94.
+- Over the per-day figures of board/budgets.json (16 Nov, old names; a measure, never a reason to stop an agent), summing a role's sessions: security $542.86 against $30, conductor $431.39 against $50, dev $150.53 against $60, journalist $79.65 against $35, abp $67.28 against $25, translator $48.08 against $10, ontologist $44.04 against $30, devops $29.61 against $20, backup $20.98 against $5, researcher $17.40 against $10. The totals run from each session's creation, so they span about three days for the oldest. 25 roles have no budget entry.
+- Model mismatch, unchanged: the SovereignWebsite studio session ($72.20, not a PrompTugal session) is configured Sonnet and was served by claude-opus-5-5.
+- Context: highest translator 774,742 (close to the 784,000 compaction threshold the harness reports), maestro@dinis 749,154, reviewer 736,224, ontologist 723,428 of 1,000,000. Context fell since 10:15 in data (774,806 to 192,079), observability@dinis (752,800 to 156,266), decisions@dinis (686,412 to 238,398), dev (575,887 to 291,672) and conductor (560,491 to 433,793): compactions or resets.
+- Worker restarts: worker_epoch rose in 42 of the 71 sessions since 10:15.
+- Conductor (new session, 52.6 h old): $340.09 in total, $6.46 an hour overall; $5.78 an hour since 10:16 (readings so far: $11.51, $6.47, $3.42, $7.80, $5.78; old session $5.12); context 433,793; worker epoch 79.
 
-## Flags (sent to cl-6.accountant and the conductor at 2026-11-28T10:17Z)
-- The same ten roles over the 16 Nov per-day figures; security is the largest (about 15 times its figure).
-- The conductor's hourly cost went up again ($3.42 to $7.80) and is above the old session's $5.12; the rate has moved a lot between readings ($11.51, $6.47, $3.42, $7.80), so no trend is claimed.
-- The studio session's model mismatch.
+## Flags (sent to cl-6.accountant and the conductor at 2026-11-28T21:17Z)
+- The same ten roles over the 16 Nov per-day figures; security is the largest (about 18 times its figure).
+- The conductor's hourly cost is again slightly above the old session's $5.12; it has moved between readings with no clear trend.
+- The studio session's model mismatch is still there.
 
 ## Open
 - ABP grant: usage reads granted; transcript reads not, so tools, hosts, refusals and breaches per agent are unmeasured.
 - Raw-detail vault, per-agent lists for abp, telemetry page: not started.
-- Next wake: 21:13 UTC.
+- Next wake: 10:13 UTC on 29 Nov.
 
 ## Conductor reset (asked at 16:41Z, first readings 16:40Z)
 - Old conductor session (22:48Z 25 Nov to 16:37Z 26 Nov): final $91.30 API-equivalent, 441,334 in, 523,816 out, 312,934,717 cache read, 2,880,124 cache write; 8 repositories attached; context 504,709 at the end. Earlier readings: $26.61 (02:38), $58.34 (11:15).
