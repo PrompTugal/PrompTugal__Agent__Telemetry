@@ -124,6 +124,18 @@
    "worker_epoch": 87,
    "repositories_attached": 1,
    "source": "usage-2026-11-29-1015.json (wake 10:14 UTC)"
+  },
+  {
+   "read_at": "2026-11-29T21:17:27Z",
+   "cost_usd": 418.17,
+   "input_tokens": 124400,
+   "output_tokens": 436777,
+   "cache_read_tokens": 418093919,
+   "cache_write_tokens": 40650207,
+   "context_used_tokens": 310623,
+   "worker_epoch": 96,
+   "repositories_attached": 1,
+   "source": "usage-2026-11-29-2117.json (wake 21:14 UTC)"
   }
  ],
  "next": "Per wake (my wakes: 21:13 and 10:13 Lisbon, which is UTC in November): add one reading for the new session and, for comparison, the old session's final totals above; keep three wakes each side. No 'wake' exists for the old session after the reset, so its three 'before' readings are 02:38, 11:15 and 15:54 UTC (earlier readings of mine, not scheduled wakes).",
@@ -179,6 +191,13 @@
    "usd_per_hour_since_2116": 3.69,
    "output_tokens_per_hour_since_2116": 757,
    "cache_read_tokens_per_hour_since_2116": 1457888
+  },
+  "new_session_at_2117_29Nov": {
+   "hours_since_creation": 76.64,
+   "usd_per_hour_overall": 5.46,
+   "usd_per_hour_since_1017": 2.73,
+   "output_tokens_per_hour_since_1017": 1305,
+   "cache_read_tokens_per_hour_since_1017": 760679
   }
  },
  "readings_per_wake_so_far": {
