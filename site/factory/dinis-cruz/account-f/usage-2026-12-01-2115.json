@@ -1,0 +1,2621 @@
+{
+ "as_of": "2026-12-01T21:15:58Z",
+ "scope": "get_session usage and metadata only; no transcripts. API-equivalent. Rows built by a helper; checked that no token or rounded cost total fell since 2117.",
+ "totals_went_down": [],
+ "configured_vs_served_model_mismatch": [
+  {
+   "agent": "studio@SovereignWebsite.dinis: Studio for SovereignWebsite",
+   "configured": "sonnet",
+   "served": "claude-opus-5-5"
+  }
+ ],
+ "previous": "usage-2026-11-29-2117.json",
+ "sessions": 75,
+ "total_cost_usd": 4145.46,
+ "like_for_like_vs_2117": {
+  "sessions": 71,
+  "cost_before": 3214.31,
+  "cost_after": 4142.25,
+  "delta": 927.94
+ },
+ "over_budget_by_role_sum": [
+  {
+   "role": "conductor",
+   "cost_usd": 743.5,
+   "per_day_usd": 50
+  },
+  {
+   "role": "security",
+   "cost_usd": 728.55,
+   "per_day_usd": 30
+  },
+  {
+   "role": "dev",
+   "cost_usd": 228.85,
+   "per_day_usd": 60
+  },
+  {
+   "role": "journalist",
+   "cost_usd": 104.94,
+   "per_day_usd": 35
+  },
+  {
+   "role": "abp",
+   "cost_usd": 102.26,
+   "per_day_usd": 25
+  },
+  {
+   "role": "ontologist",
+   "cost_usd": 83.18,
+   "per_day_usd": 30
+  },
+  {
+   "role": "translator",
+   "cost_usd": 59.27,
+   "per_day_usd": 10
+  },
+  {
+   "role": "correspondent",
+   "cost_usd": 46.27,
+   "per_day_usd": 40
+  },
+  {
+   "role": "backup",
+   "cost_usd": 33.41,
+   "per_day_usd": 5
+  },
+  {
+   "role": "devops",
+   "cost_usd": 31.35,
+   "per_day_usd": 20
+  },
+  {
+   "role": "researcher",
+   "cost_usd": 30.26,
+   "per_day_usd": 10
+  }
+ ],
+ "rows": [
+  {
+   "agent": "infra",
+   "id": "session_016CrbJMTBpiuD87CmNWcUd6",
+   "title": "cl-6.infra@PrompTugal.dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "idle",
+   "created_at": "2026-11-25T22:48:43.924718Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 28,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 185.09,
+    "input_tokens": 81449,
+    "output_tokens": 619238,
+    "cache_read_tokens": 447622924,
+    "cache_write_tokens": 10283046
+   },
+   "context": {
+    "used_tokens": 523166,
+    "max_tokens": 1000000,
+    "used_at_2117": 238505
+   },
+   "since_2117_utc": {
+    "cost_usd": 33.13,
+    "input_tokens": 5317,
+    "output_tokens": 78341,
+    "cache_read_tokens": 50823800,
+    "cache_write_tokens": 2603623
+   },
+   "reset_or_replaced": [
+    "worker epoch 23 to 28"
+   ]
+  },
+  {
+   "agent": "conductor",
+   "id": "session_016CrbJKttr9TiHHDsuGnmF1",
+   "title": "[ARCHIVED, replaced 26 Nov 16:38] cl-6.conductor@PrompTugal.dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "archived",
+   "created_at": "2026-11-25T22:48:46.168274Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 18,
+   "repos": 8,
+   "totals": {
+    "cost_usd": 91.3,
+    "input_tokens": 441334,
+    "output_tokens": 523816,
+    "cache_read_tokens": 312934717,
+    "cache_write_tokens": 2880124
+   },
+   "context": {
+    "used_tokens": 504709,
+    "max_tokens": 1000000,
+    "used_at_2117": 504709
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [],
+   "budget_per_day_usd": 50
+  },
+  {
+   "agent": "router@dinis",
+   "id": "session_016CrbJJ742C2CdXXkrRs1Zq",
+   "title": "cl-6.router@dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "archived",
+   "created_at": "2026-11-25T22:49:47.605472Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 33,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 46.51,
+    "input_tokens": 1370,
+    "output_tokens": 81826,
+    "cache_read_tokens": 35085312,
+    "cache_write_tokens": 4730097
+   },
+   "context": {
+    "used_tokens": 337110,
+    "max_tokens": 1000000,
+    "used_at_2117": 330844
+   },
+   "since_2117_utc": {
+    "cost_usd": 4.7,
+    "input_tokens": 11,
+    "output_tokens": 1086,
+    "cache_read_tokens": 1459332,
+    "cache_write_tokens": 548087
+   },
+   "reset_or_replaced": [
+    "worker epoch 29 to 33",
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "helm@dinis",
+   "id": "session_016CrbJMrS4XKpxUPGCj2Yhf",
+   "title": "cl-6.helm@dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "archived",
+   "created_at": "2026-11-25T23:08:22.950102Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 1,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 0.75,
+    "input_tokens": 14,
+    "output_tokens": 3634,
+    "cache_read_tokens": 421876,
+    "cache_write_tokens": 74264
+   },
+   "context": {
+    "used_tokens": 91516,
+    "max_tokens": 1000000,
+    "used_at_2117": 91516
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "decisions@dinis",
+   "id": "session_016CrbJMwTgwKXwaYUTEopQk",
+   "title": "cl-6.decisions@dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "idle",
+   "created_at": "2026-11-25T23:15:25.329452Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 64,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 379.88,
+    "input_tokens": 173097,
+    "output_tokens": 500591,
+    "cache_read_tokens": 397905926,
+    "cache_write_tokens": 36187488
+   },
+   "context": {
+    "used_tokens": 499762,
+    "max_tokens": 1000000,
+    "used_at_2117": 420610
+   },
+   "since_2117_utc": {
+    "cost_usd": 89.48,
+    "input_tokens": 46395,
+    "output_tokens": 128747,
+    "cache_read_tokens": 94911977,
+    "cache_write_tokens": 8464491
+   },
+   "reset_or_replaced": [
+    "worker epoch 49 to 64"
+   ]
+  },
+  {
+   "agent": "security@dinis",
+   "id": "session_016CrbJJS2JEBgcWYnXZQGrE",
+   "title": "cl-6.security@dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "idle",
+   "created_at": "2026-11-25T23:15:27.601217Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 7,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 42.18,
+    "input_tokens": 5416,
+    "output_tokens": 113064,
+    "cache_read_tokens": 67398163,
+    "cache_write_tokens": 3300836
+   },
+   "context": {
+    "used_tokens": 648768,
+    "max_tokens": 1000000,
+    "used_at_2117": 648768
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": []
+  },
+  {
+   "agent": "strategy@dinis",
+   "id": "session_016CrbJKwZL7zgYhVwDosQsT",
+   "title": "cl-6.strategy@dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "archived",
+   "created_at": "2026-11-25T23:15:29.854901Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 1,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 0.93,
+    "input_tokens": 38,
+    "output_tokens": 7946,
+    "cache_read_tokens": 1807253,
+    "cache_write_tokens": 51086
+   },
+   "context": {
+    "used_tokens": 112537,
+    "max_tokens": 1000000,
+    "used_at_2117": 112537
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "accountant@dinis",
+   "id": "session_016CrbJJ7NP5eaJypGAHgdGi",
+   "title": "[ARCHIVED, replaced 26 Nov 16:56] cl-6.accountant@dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-25T23:15:32.076854Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 6,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 17.7,
+    "input_tokens": 7333,
+    "output_tokens": 101184,
+    "cache_read_tokens": 50232692,
+    "cache_write_tokens": 2910318
+   },
+   "context": {
+    "used_tokens": 557880,
+    "max_tokens": 1000000,
+    "used_at_2117": 557880
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": []
+  },
+  {
+   "agent": "abp",
+   "id": "session_016CrbJK3xXBhUMA6rucuPPd",
+   "title": "[ARCHIVED, replaced 26 Nov 16:55] cl-6.abp@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T01:31:07.478540Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 9,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 26.45,
+    "input_tokens": 16274,
+    "output_tokens": 387878,
+    "cache_read_tokens": 138666904,
+    "cache_write_tokens": 2161659
+   },
+   "context": {
+    "used_tokens": 128007,
+    "max_tokens": 1000000,
+    "used_at_2117": 128007
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [],
+   "budget_per_day_usd": 25
+  },
+  {
+   "agent": "data",
+   "id": "session_016CrbJJKUtCUXi5dhrb3Ahs",
+   "title": "cl-6.data@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "running",
+   "created_at": "2026-11-26T01:41:09.189404Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 40,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 108.2,
+    "input_tokens": 88042,
+    "output_tokens": 415148,
+    "cache_read_tokens": 279953441,
+    "cache_write_tokens": 18956198
+   },
+   "context": {
+    "used_tokens": 496288,
+    "max_tokens": 1000000,
+    "used_at_2117": 238848
+   },
+   "since_2117_utc": {
+    "cost_usd": 17.94,
+    "input_tokens": 5838,
+    "output_tokens": 64103,
+    "cache_read_tokens": 51684837,
+    "cache_write_tokens": 3026717
+   },
+   "reset_or_replaced": [
+    "worker epoch 31 to 40",
+    "status idle to running since 2117"
+   ]
+  },
+  {
+   "agent": "weather",
+   "id": "session_016CrbJMaWr7p8W8MaDmhsYG",
+   "title": "cl-6.weather@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:41:11.269722Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 27,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 33.83,
+    "input_tokens": 9209,
+    "output_tokens": 118091,
+    "cache_read_tokens": 100844492,
+    "cache_write_tokens": 5631844
+   },
+   "context": {
+    "used_tokens": 520279,
+    "max_tokens": 1000000,
+    "used_at_2117": 408999
+   },
+   "since_2117_utc": {
+    "cost_usd": 11.82,
+    "input_tokens": 4765,
+    "output_tokens": 46616,
+    "cache_read_tokens": 47491862,
+    "cache_write_tokens": 1646466
+   },
+   "reset_or_replaced": [
+    "worker epoch 18 to 27"
+   ]
+  },
+  {
+   "agent": "travel",
+   "id": "session_016CrbJMxEaAKd9efCfrsom6",
+   "title": "cl-6.travel@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:41:13.374147Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 9,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 9.11,
+    "input_tokens": 49461,
+    "output_tokens": 106913,
+    "cache_read_tokens": 36004686,
+    "cache_write_tokens": 1104053
+   },
+   "context": {
+    "used_tokens": 333464,
+    "max_tokens": 1000000,
+    "used_at_2117": 333464
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": []
+  },
+  {
+   "agent": "civic",
+   "id": "session_016CrbJMSWe1qtqBQrSeeHQf",
+   "title": "cl-6.civic@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:41:15.474456Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 23,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 31.57,
+    "input_tokens": 4129,
+    "output_tokens": 173433,
+    "cache_read_tokens": 95444985,
+    "cache_write_tokens": 5064281
+   },
+   "context": {
+    "used_tokens": 538500,
+    "max_tokens": 1000000,
+    "used_at_2117": 479278
+   },
+   "since_2117_utc": {
+    "cost_usd": 8.15,
+    "input_tokens": 3135,
+    "output_tokens": 26268,
+    "cache_read_tokens": 24841006,
+    "cache_write_tokens": 1348252
+   },
+   "reset_or_replaced": [
+    "worker epoch 19 to 23"
+   ]
+  },
+  {
+   "agent": "startups",
+   "id": "session_016CrbJHzEkmE5jEdT2WpVzC",
+   "title": "cl-6.startups@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:41:17.665593Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 18,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 22.92,
+    "input_tokens": 280983,
+    "output_tokens": 134231,
+    "cache_read_tokens": 55863779,
+    "cache_write_tokens": 3978607
+   },
+   "context": {
+    "used_tokens": 434244,
+    "max_tokens": 1000000,
+    "used_at_2117": 408254
+   },
+   "since_2117_utc": {
+    "cost_usd": 3.39,
+    "input_tokens": 30644,
+    "output_tokens": 9885,
+    "cache_read_tokens": 3925116,
+    "cache_write_tokens": 724613
+   },
+   "reset_or_replaced": [
+    "worker epoch 15 to 18"
+   ]
+  },
+  {
+   "agent": "library",
+   "id": "session_016CrbJNfPpkijB4Czf4L2DD",
+   "title": "cl-6.library@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:41:19.931760Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 12,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 34.51,
+    "input_tokens": 2870,
+    "output_tokens": 96428,
+    "cache_read_tokens": 55696534,
+    "cache_write_tokens": 6989638
+   },
+   "context": {
+    "used_tokens": 671743,
+    "max_tokens": 1000000,
+    "used_at_2117": 632034
+   },
+   "since_2117_utc": {
+    "cost_usd": 5.25,
+    "input_tokens": 12,
+    "output_tokens": 3432,
+    "cache_read_tokens": 2749741,
+    "cache_write_tokens": 1235221
+   },
+   "reset_or_replaced": [
+    "worker epoch 11 to 12"
+   ]
+  },
+  {
+   "agent": "signals",
+   "id": "session_016CrbJLzfdz51sDBekg8v8X",
+   "title": "cl-6.signals@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:41:22.140246Z",
+   "read_at": "2026-12-01T21:18:25Z",
+   "worker_epoch": 12,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 8.86,
+    "input_tokens": 2860,
+    "output_tokens": 89460,
+    "cache_read_tokens": 34178904,
+    "cache_write_tokens": 1131324
+   },
+   "context": {
+    "used_tokens": 309084,
+    "max_tokens": 1000000,
+    "used_at_2117": 309084
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": []
+  },
+  {
+   "agent": "cyber",
+   "id": "session_016CrbJLwU9iQ41Xv3q2VZwk",
+   "title": "cl-6.cyber@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:41:24.312315Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 10,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 28.55,
+    "input_tokens": 4430,
+    "output_tokens": 129055,
+    "cache_read_tokens": 67154872,
+    "cache_write_tokens": 5129252
+   },
+   "context": {
+    "used_tokens": 640787,
+    "max_tokens": 1000000,
+    "used_at_2117": 640787
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": []
+  },
+  {
+   "agent": "events",
+   "id": "session_016CrbJNMHQRQmkvWGwFt7BL",
+   "title": "cl-6.events@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:41:26.417257Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 14,
+   "repos": 3,
+   "totals": {
+    "cost_usd": 13.16,
+    "input_tokens": 5449,
+    "output_tokens": 105698,
+    "cache_read_tokens": 46503950,
+    "cache_write_tokens": 1857221
+   },
+   "context": {
+    "used_tokens": 364070,
+    "max_tokens": 1000000,
+    "used_at_2117": 300493
+   },
+   "since_2117_utc": {
+    "cost_usd": 4.47,
+    "input_tokens": 3657,
+    "output_tokens": 28420,
+    "cache_read_tokens": 19483900,
+    "cache_write_tokens": 557070
+   },
+   "reset_or_replaced": [
+    "worker epoch 12 to 14"
+   ]
+  },
+  {
+   "agent": "live",
+   "id": "session_016CrbJMc7qc59eSmeqUAW6q",
+   "title": "cl-6.live@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:41:28.312852Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 12,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 26.26,
+    "input_tokens": 2317,
+    "output_tokens": 63014,
+    "cache_read_tokens": 41990792,
+    "cache_write_tokens": 5355728
+   },
+   "context": {
+    "used_tokens": 568914,
+    "max_tokens": 1000000,
+    "used_at_2117": 568914
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": []
+  },
+  {
+   "agent": "videos",
+   "id": "session_016CrbJMuWrQhMqNFVLoX3dS",
+   "title": "cl-6.videos@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:41:30.432981Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 14,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 13.78,
+    "input_tokens": 6539,
+    "output_tokens": 114728,
+    "cache_read_tokens": 55662148,
+    "cache_write_tokens": 1759013
+   },
+   "context": {
+    "used_tokens": 381250,
+    "max_tokens": 1000000,
+    "used_at_2117": 338185
+   },
+   "since_2117_utc": {
+    "cost_usd": 2.95,
+    "input_tokens": 2616,
+    "output_tokens": 21523,
+    "cache_read_tokens": 14545596,
+    "cache_write_tokens": 317281
+   },
+   "reset_or_replaced": [
+    "worker epoch 13 to 14"
+   ]
+  },
+  {
+   "agent": "bulletins",
+   "id": "session_016CrbJN84epGHrjZ5CT51bY",
+   "title": "cl-6.bulletins@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:41:32.565401Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 12,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 8.6,
+    "input_tokens": 3807,
+    "output_tokens": 70971,
+    "cache_read_tokens": 26263774,
+    "cache_write_tokens": 1310495
+   },
+   "context": {
+    "used_tokens": 291099,
+    "max_tokens": 1000000,
+    "used_at_2117": 291099
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": []
+  },
+  {
+   "agent": "fringe",
+   "id": "session_016CrbJKaYmvvH9W9jBkyyHE",
+   "title": "cl-6.fringe@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T01:41:34.701650Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 3,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 3.07,
+    "input_tokens": 84,
+    "output_tokens": 31400,
+    "cache_read_tokens": 5949979,
+    "cache_write_tokens": 539450
+   },
+   "context": {
+    "used_tokens": 247984,
+    "max_tokens": 1000000,
+    "used_at_2117": 247984
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": []
+  },
+  {
+   "agent": "swarm",
+   "id": "session_016CrbJNB2WPgCAvU2KSmRmY",
+   "title": "cl-6.swarm@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T01:41:36.785255Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 3,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 1.34,
+    "input_tokens": 79,
+    "output_tokens": 24944,
+    "cache_read_tokens": 6132178,
+    "cache_write_tokens": 118462
+   },
+   "context": {
+    "used_tokens": 183512,
+    "max_tokens": 1000000,
+    "used_at_2117": 183512
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": []
+  },
+  {
+   "agent": "journalist",
+   "id": "session_016CrbJLhtarwbcbxJnrF3bP",
+   "title": "[ARCHIVED, replaced 26 Nov 16:56] cl-6.journalist@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T01:43:26.960923Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 11,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 30.85,
+    "input_tokens": 69212,
+    "output_tokens": 126002,
+    "cache_read_tokens": 89073869,
+    "cache_write_tokens": 5160413
+   },
+   "context": {
+    "used_tokens": 692295,
+    "max_tokens": 1000000,
+    "used_at_2117": 692295
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [],
+   "budget_per_day_usd": 35
+  },
+  {
+   "agent": "dev",
+   "id": "session_016CrbJKEPqF3pNfbncgHqvy",
+   "title": "cl-6.dev@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "running",
+   "created_at": "2026-11-26T01:43:29.328474Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 39,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 228.85,
+    "input_tokens": 89739,
+    "output_tokens": 1940014,
+    "cache_read_tokens": 1540588680,
+    "cache_write_tokens": 13754916
+   },
+   "context": {
+    "used_tokens": 124695,
+    "max_tokens": 1000000,
+    "used_at_2117": 430442
+   },
+   "since_2117_utc": {
+    "cost_usd": 67.64,
+    "input_tokens": 38146,
+    "output_tokens": 572274,
+    "cache_read_tokens": 511029975,
+    "cache_write_tokens": 2673254
+   },
+   "reset_or_replaced": [
+    "context fell 430442 to 124695 since 2117 (compaction or reset)",
+    "worker epoch 31 to 39",
+    "status idle to running since 2117"
+   ],
+   "budget_per_day_usd": 60
+  },
+  {
+   "agent": "security",
+   "id": "session_016CrbJKgXxEmneR8fKwoPhS",
+   "title": "cl-6.security@PrompTugal.dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "running",
+   "created_at": "2026-11-26T01:43:31.460424Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 194,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 728.55,
+    "input_tokens": 925771,
+    "output_tokens": 1814696,
+    "cache_read_tokens": 1480199129,
+    "cache_write_tokens": 49106722
+   },
+   "context": {
+    "used_tokens": 387458,
+    "max_tokens": 1000000,
+    "used_at_2117": 326514
+   },
+   "since_2117_utc": {
+    "cost_usd": 137.91,
+    "input_tokens": 37225,
+    "output_tokens": 461497,
+    "cache_read_tokens": 428762970,
+    "cache_write_tokens": 5341554
+   },
+   "reset_or_replaced": [
+    "worker epoch 125 to 194",
+    "status idle to running since 2117"
+   ],
+   "budget_per_day_usd": 30
+  },
+  {
+   "agent": "correspondent",
+   "id": "session_016CrbJKBK3KAiWXzESjt3zH",
+   "title": "cl-6.correspondent@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T01:43:33.696853Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 43,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 46.27,
+    "input_tokens": 116822,
+    "output_tokens": 208916,
+    "cache_read_tokens": 162832033,
+    "cache_write_tokens": 7308194
+   },
+   "context": {
+    "used_tokens": 648102,
+    "max_tokens": 1000000,
+    "used_at_2117": 519243
+   },
+   "since_2117_utc": {
+    "cost_usd": 20.07,
+    "input_tokens": 57221,
+    "output_tokens": 58916,
+    "cache_read_tokens": 64933856,
+    "cache_write_tokens": 3340587
+   },
+   "reset_or_replaced": [
+    "worker epoch 33 to 43"
+   ],
+   "budget_per_day_usd": 40
+  },
+  {
+   "agent": "places",
+   "id": "session_016CrbJJcoCJnQM6GGY1xC5K",
+   "title": "cl-6.places@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:16:31.071450Z",
+   "read_at": "2026-12-01T21:17:56Z",
+   "worker_epoch": 33,
+   "repos": 36,
+   "totals": {
+    "cost_usd": 47.29,
+    "input_tokens": 12328,
+    "output_tokens": 139676,
+    "cache_read_tokens": 116457155,
+    "cache_write_tokens": 8548477
+   },
+   "context": {
+    "used_tokens": 557883,
+    "max_tokens": 1000000,
+    "used_at_2117": 511566
+   },
+   "since_2117_utc": {
+    "cost_usd": 13.27,
+    "input_tokens": 1084,
+    "output_tokens": 14512,
+    "cache_read_tokens": 16995668,
+    "cache_write_tokens": 2853080
+   },
+   "reset_or_replaced": [
+    "worker epoch 26 to 33"
+   ]
+  },
+  {
+   "agent": "designer",
+   "id": "session_016CrbJKnk1brEbFLeWGxmxT",
+   "title": "cl-6.designer@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "running",
+   "created_at": "2026-11-26T02:23:09.051308Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 55,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 49.49,
+    "input_tokens": 16096,
+    "output_tokens": 406497,
+    "cache_read_tokens": 232412879,
+    "cache_write_tokens": 5527019
+   },
+   "context": {
+    "used_tokens": 345130,
+    "max_tokens": 1000000,
+    "used_at_2117": 211861
+   },
+   "since_2117_utc": {
+    "cost_usd": 6.0,
+    "input_tokens": 3745,
+    "output_tokens": 52711,
+    "cache_read_tokens": 27617352,
+    "cache_write_tokens": 673607
+   },
+   "reset_or_replaced": [
+    "worker epoch 43 to 55",
+    "status idle to running since 2117"
+   ],
+   "budget_per_day_usd": 50
+  },
+  {
+   "agent": "accountant",
+   "id": "session_016CrbJLU6NN6yvcGyy3HEg3",
+   "title": "cl-6.accountant@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:11.202851Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 18,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 7.49,
+    "input_tokens": 5800,
+    "output_tokens": 45975,
+    "cache_read_tokens": 16186879,
+    "cache_write_tokens": 1347685
+   },
+   "context": {
+    "used_tokens": 213795,
+    "max_tokens": 1000000,
+    "used_at_2117": 209503
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.66,
+    "input_tokens": 6,
+    "output_tokens": 1181,
+    "cache_read_tokens": 487948,
+    "cache_write_tokens": 149826
+   },
+   "reset_or_replaced": [
+    "worker epoch 17 to 18"
+   ],
+   "budget_per_day_usd": 10
+  },
+  {
+   "agent": "ontologist",
+   "id": "session_016CrbJKcMRN3j2H1qSP6eGy",
+   "title": "cl-6.ontologist@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:13.346066Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 28,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 83.18,
+    "input_tokens": 45108,
+    "output_tokens": 288889,
+    "cache_read_tokens": 170949854,
+    "cache_write_tokens": 15770987
+   },
+   "context": {
+    "used_tokens": 674646,
+    "max_tokens": 1000000,
+    "used_at_2117": 100367
+   },
+   "since_2117_utc": {
+    "cost_usd": 26.81,
+    "input_tokens": 1923,
+    "output_tokens": 120486,
+    "cache_read_tokens": 83700229,
+    "cache_write_tokens": 4305224
+   },
+   "reset_or_replaced": [
+    "worker epoch 17 to 28"
+   ],
+   "budget_per_day_usd": 30
+  },
+  {
+   "agent": "observability",
+   "id": "session_016CrbJK6qQvXVy64vKPgEe1",
+   "title": "cl-6.observability@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:15.462270Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 8,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 20.39,
+    "input_tokens": 6545,
+    "output_tokens": 54794,
+    "cache_read_tokens": 28681583,
+    "cache_write_tokens": 4238235
+   },
+   "context": {
+    "used_tokens": 499364,
+    "max_tokens": 1000000,
+    "used_at_2117": 348921
+   },
+   "since_2117_utc": {
+    "cost_usd": 11.53,
+    "input_tokens": 2630,
+    "output_tokens": 24061,
+    "cache_read_tokens": 18990934,
+    "cache_write_tokens": 2343828
+   },
+   "reset_or_replaced": [
+    "worker epoch 5 to 8"
+   ],
+   "budget_per_day_usd": 30
+  },
+  {
+   "agent": "devops",
+   "id": "session_016CrbJLNFt4cFTXMVgkqcCY",
+   "title": "[ARCHIVED, replaced 26 Nov 16:56] cl-6.devops@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T02:23:17.705789Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 11,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 26.62,
+    "input_tokens": 5887,
+    "output_tokens": 84547,
+    "cache_read_tokens": 43740225,
+    "cache_write_tokens": 5433344
+   },
+   "context": {
+    "used_tokens": 614362,
+    "max_tokens": 1000000,
+    "used_at_2117": 614362
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [],
+   "budget_per_day_usd": 20
+  },
+  {
+   "agent": "sherpa",
+   "id": "session_016CrbJMWWVdEEuaqxoSn7QC",
+   "title": "cl-6.sherpa@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:19.911830Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 18,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 18.36,
+    "input_tokens": 5161,
+    "output_tokens": 120740,
+    "cache_read_tokens": 40422414,
+    "cache_write_tokens": 3275928
+   },
+   "context": {
+    "used_tokens": 391461,
+    "max_tokens": 1000000,
+    "used_at_2117": 366505
+   },
+   "since_2117_utc": {
+    "cost_usd": 2.96,
+    "input_tokens": 20,
+    "output_tokens": 9176,
+    "cache_read_tokens": 3158629,
+    "cache_write_tokens": 639927
+   },
+   "reset_or_replaced": [
+    "worker epoch 15 to 18"
+   ],
+   "budget_per_day_usd": 25
+  },
+  {
+   "agent": "synthetic",
+   "id": "session_016CrbJMS4781bAVGCP7qfap",
+   "title": "cl-6.synthetic@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:22.087363Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 30,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 38.27,
+    "input_tokens": 4000,
+    "output_tokens": 285839,
+    "cache_read_tokens": 138078267,
+    "cache_write_tokens": 5395248
+   },
+   "context": {
+    "used_tokens": 718306,
+    "max_tokens": 1000000,
+    "used_at_2117": 572764
+   },
+   "since_2117_utc": {
+    "cost_usd": 12.78,
+    "input_tokens": 155,
+    "output_tokens": 73958,
+    "cache_read_tokens": 47927444,
+    "cache_write_tokens": 1810042
+   },
+   "reset_or_replaced": [
+    "worker epoch 23 to 30"
+   ],
+   "budget_per_day_usd": 60
+  },
+  {
+   "agent": "rights",
+   "id": "session_016CrbJJ4rKxNqiEKKhAaWAT",
+   "title": "cl-6.rights@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:24.104040Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 41,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 86.12,
+    "input_tokens": 19668,
+    "output_tokens": 297413,
+    "cache_read_tokens": 134148351,
+    "cache_write_tokens": 17417530
+   },
+   "context": {
+    "used_tokens": 217132,
+    "max_tokens": 1000000,
+    "used_at_2117": 451900
+   },
+   "since_2117_utc": {
+    "cost_usd": 30.11,
+    "input_tokens": 9301,
+    "output_tokens": 100152,
+    "cache_read_tokens": 50075225,
+    "cache_write_tokens": 6016560
+   },
+   "reset_or_replaced": [
+    "context fell 451900 to 217132 since 2117 (compaction or reset)",
+    "worker epoch 21 to 41"
+   ]
+  },
+  {
+   "agent": "translator",
+   "id": "session_016CrbJHy25niw9qrWwrVc9S",
+   "title": "cl-6.translator@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:26.178294Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 21,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 59.27,
+    "input_tokens": 39914,
+    "output_tokens": 132077,
+    "cache_read_tokens": 58571454,
+    "cache_write_tokens": 13000615
+   },
+   "context": {
+    "used_tokens": 250156,
+    "max_tokens": 1000000,
+    "used_at_2117": 173094
+   },
+   "since_2117_utc": {
+    "cost_usd": 2.87,
+    "input_tokens": 8,
+    "output_tokens": 427,
+    "cache_read_tokens": 140588,
+    "cache_write_tokens": 711775
+   },
+   "reset_or_replaced": [
+    "worker epoch 18 to 21"
+   ],
+   "budget_per_day_usd": 10
+  },
+  {
+   "agent": "telemetry",
+   "id": "session_016CrbJKQ8xgNBKsWaaetm7x",
+   "title": "cl-6.telemetry@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "running",
+   "created_at": "2026-11-26T02:23:28.295373Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 17,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 27.41,
+    "input_tokens": 7891,
+    "output_tokens": 359483,
+    "cache_read_tokens": 51647030,
+    "cache_write_tokens": 5458334
+   },
+   "context": {
+    "used_tokens": 411403,
+    "max_tokens": 1000000,
+    "used_at_2117": 388302
+   },
+   "since_2117_utc": {
+    "cost_usd": 2.94,
+    "input_tokens": 544,
+    "output_tokens": 42424,
+    "cache_read_tokens": 4568326,
+    "cache_write_tokens": 607924
+   },
+   "reset_or_replaced": [
+    "worker epoch 14 to 17"
+   ]
+  },
+  {
+   "agent": "historian",
+   "id": "session_016CrbJLLxVYAM8QwqHBV7aM",
+   "title": "cl-6.historian@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:30.367297Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 17,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 12.93,
+    "input_tokens": 112757,
+    "output_tokens": 84186,
+    "cache_read_tokens": 23262380,
+    "cache_write_tokens": 2383745
+   },
+   "context": {
+    "used_tokens": 313262,
+    "max_tokens": 1000000,
+    "used_at_2117": 280570
+   },
+   "since_2117_utc": {
+    "cost_usd": 2.36,
+    "input_tokens": 24,
+    "output_tokens": 12532,
+    "cache_read_tokens": 3394940,
+    "cache_write_tokens": 475811
+   },
+   "reset_or_replaced": [
+    "worker epoch 14 to 17"
+   ],
+   "budget_per_day_usd": 15
+  },
+  {
+   "agent": "researcher",
+   "id": "session_016CrbJMo1RxSSek8dG1KAgr",
+   "title": "cl-6.researcher@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:32.435159Z",
+   "read_at": "2026-12-01T21:17:18Z",
+   "worker_epoch": 23,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 30.26,
+    "input_tokens": 118701,
+    "output_tokens": 149073,
+    "cache_read_tokens": 64783589,
+    "cache_write_tokens": 5560734
+   },
+   "context": {
+    "used_tokens": 480058,
+    "max_tokens": 1000000,
+    "used_at_2117": 414975
+   },
+   "since_2117_utc": {
+    "cost_usd": 9.77,
+    "input_tokens": 109456,
+    "output_tokens": 29930,
+    "cache_read_tokens": 15251626,
+    "cache_write_tokens": 1982382
+   },
+   "reset_or_replaced": [
+    "worker epoch 16 to 23"
+   ],
+   "budget_per_day_usd": 10
+  },
+  {
+   "agent": "outreach",
+   "id": "session_016CrbJKSAFT2v7Mkhpc4uJd",
+   "title": "cl-6.outreach@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:34.428148Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 5,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 1.14,
+    "input_tokens": 1067,
+    "output_tokens": 13632,
+    "cache_read_tokens": 2735811,
+    "cache_write_tokens": 180771
+   },
+   "context": {
+    "used_tokens": 119434,
+    "max_tokens": 1000000,
+    "used_at_2117": 119434
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [],
+   "budget_per_day_usd": 20
+  },
+  {
+   "agent": "backup",
+   "id": "session_016CrbJLUcdAqJPbap3cW4nW",
+   "title": "cl-6.backup@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:36.555811Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 16,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 33.41,
+    "input_tokens": 2951,
+    "output_tokens": 43953,
+    "cache_read_tokens": 16387712,
+    "cache_write_tokens": 7831805
+   },
+   "context": {
+    "used_tokens": 598841,
+    "max_tokens": 1000000,
+    "used_at_2117": 550648
+   },
+   "since_2117_utc": {
+    "cost_usd": 4.5,
+    "input_tokens": 7,
+    "output_tokens": 2308,
+    "cache_read_tokens": 1265966,
+    "cache_write_tokens": 1089816
+   },
+   "reset_or_replaced": [
+    "worker epoch 13 to 16"
+   ],
+   "budget_per_day_usd": 5
+  },
+  {
+   "agent": "investors",
+   "id": "session_016CrbJJDSkkAQSxQ7VDxwzv",
+   "title": "cl-6.investors@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:38.779549Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 18,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 10.76,
+    "input_tokens": 3025,
+    "output_tokens": 56545,
+    "cache_read_tokens": 19454202,
+    "cache_write_tokens": 2060419
+   },
+   "context": {
+    "used_tokens": 251227,
+    "max_tokens": 1000000,
+    "used_at_2117": 214786
+   },
+   "since_2117_utc": {
+    "cost_usd": 3.51,
+    "input_tokens": 556,
+    "output_tokens": 12652,
+    "cache_read_tokens": 5683768,
+    "cache_write_tokens": 702255
+   },
+   "reset_or_replaced": [
+    "worker epoch 13 to 18"
+   ],
+   "budget_per_day_usd": 15
+  },
+  {
+   "agent": "customers",
+   "id": "session_016CrbJKeq1CbrSckUAYEf2f",
+   "title": "cl-6.customers@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:40.818052Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 18,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 11.69,
+    "input_tokens": 1761,
+    "output_tokens": 56601,
+    "cache_read_tokens": 19969633,
+    "cache_write_tokens": 2277569
+   },
+   "context": {
+    "used_tokens": 270473,
+    "max_tokens": 1000000,
+    "used_at_2117": 256941
+   },
+   "since_2117_utc": {
+    "cost_usd": 1.82,
+    "input_tokens": 16,
+    "output_tokens": 2943,
+    "cache_read_tokens": 1714173,
+    "cache_write_tokens": 404615
+   },
+   "reset_or_replaced": [
+    "worker epoch 15 to 18"
+   ],
+   "budget_per_day_usd": 15
+  },
+  {
+   "agent": "reviewer",
+   "id": "session_016CrbJMGozMvJhLHPUTvy9j",
+   "title": "cl-6.reviewer@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:42.873Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 19,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 56.1,
+    "input_tokens": 157126,
+    "output_tokens": 121504,
+    "cache_read_tokens": 54085733,
+    "cache_write_tokens": 12288226
+   },
+   "context": {
+    "used_tokens": 179815,
+    "max_tokens": 1000000,
+    "used_at_2117": 109183
+   },
+   "since_2117_utc": {
+    "cost_usd": 2.49,
+    "input_tokens": 118216,
+    "output_tokens": 11252,
+    "cache_read_tokens": 2462242,
+    "cache_write_tokens": 472545
+   },
+   "reset_or_replaced": [
+    "worker epoch 15 to 19"
+   ]
+  },
+  {
+   "agent": "curator",
+   "id": "session_016CrbJLsMrLvFQSaXufU7Xs",
+   "title": "cl-6.curator@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:44.973298Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 20,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 17.92,
+    "input_tokens": 199583,
+    "output_tokens": 91104,
+    "cache_read_tokens": 37985931,
+    "cache_write_tokens": 3287226
+   },
+   "context": {
+    "used_tokens": 352247,
+    "max_tokens": 1000000,
+    "used_at_2117": 325588
+   },
+   "since_2117_utc": {
+    "cost_usd": 4.02,
+    "input_tokens": 45746,
+    "output_tokens": 8659,
+    "cache_read_tokens": 5639136,
+    "cache_write_tokens": 838220
+   },
+   "reset_or_replaced": [
+    "worker epoch 16 to 20"
+   ]
+  },
+  {
+   "agent": "checker",
+   "id": "session_016CrbJKoRCCouKXS7AP8XFe",
+   "title": "cl-6.checker@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:47.166360Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 22,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 34.09,
+    "input_tokens": 4887,
+    "output_tokens": 225817,
+    "cache_read_tokens": 91869774,
+    "cache_write_tokens": 5714648
+   },
+   "context": {
+    "used_tokens": 592615,
+    "max_tokens": 1000000,
+    "used_at_2117": 520304
+   },
+   "since_2117_utc": {
+    "cost_usd": 8.36,
+    "input_tokens": 68,
+    "output_tokens": 32433,
+    "cache_read_tokens": 19169268,
+    "cache_write_tokens": 1530215
+   },
+   "reset_or_replaced": [
+    "worker epoch 18 to 22"
+   ]
+  },
+  {
+   "agent": "programme",
+   "id": "session_016CrbJLwnkTq2kxfioHp6py",
+   "title": "cl-6.programme@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:49.213129Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 17,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 9.66,
+    "input_tokens": 3480,
+    "output_tokens": 44927,
+    "cache_read_tokens": 15707559,
+    "cache_write_tokens": 1906254
+   },
+   "context": {
+    "used_tokens": 247274,
+    "max_tokens": 1000000,
+    "used_at_2117": 227409
+   },
+   "since_2117_utc": {
+    "cost_usd": 2.41,
+    "input_tokens": 26,
+    "output_tokens": 4805,
+    "cache_read_tokens": 2564721,
+    "cache_write_tokens": 526323
+   },
+   "reset_or_replaced": [
+    "worker epoch 13 to 17"
+   ]
+  },
+  {
+   "agent": "analyst",
+   "id": "session_016CrbJKUGGAH6r8MhbuAxyV",
+   "title": "cl-6.analyst@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T02:23:51.340574Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 18,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 11.14,
+    "input_tokens": 4576,
+    "output_tokens": 61425,
+    "cache_read_tokens": 23748475,
+    "cache_write_tokens": 2033750
+   },
+   "context": {
+    "used_tokens": 272859,
+    "max_tokens": 1000000,
+    "used_at_2117": 257013
+   },
+   "since_2117_utc": {
+    "cost_usd": 1.84,
+    "input_tokens": 14,
+    "output_tokens": 3970,
+    "cache_read_tokens": 1720601,
+    "cache_write_tokens": 407745
+   },
+   "reset_or_replaced": [
+    "worker epoch 15 to 18"
+   ]
+  },
+  {
+   "agent": "maestro@dinis",
+   "id": "session_016CrbJLv54Kh4CSTzagW2G3",
+   "title": "cl-6.maestro@dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "running",
+   "created_at": "2026-11-26T13:43:21.458786Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 160,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 207.16,
+    "input_tokens": 1022524,
+    "output_tokens": 1042700,
+    "cache_read_tokens": 631263131,
+    "cache_write_tokens": 8367823
+   },
+   "context": {
+    "used_tokens": 626583,
+    "max_tokens": 1000000,
+    "used_at_2117": 195639
+   },
+   "since_2117_utc": {
+    "cost_usd": 76.72,
+    "input_tokens": 19549,
+    "output_tokens": 221637,
+    "cache_read_tokens": 145933423,
+    "cache_write_tokens": 5618731
+   },
+   "reset_or_replaced": [
+    "worker epoch 114 to 160",
+    "status idle to running since 2117"
+   ]
+  },
+  {
+   "agent": "conductor@sgit.dinis",
+   "id": "session_016CrbJJApzXjpoWrGMpA4u9",
+   "title": "cl-6.conductor@sgit.dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T13:54:21.649847Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 3,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 7.96,
+    "input_tokens": 158,
+    "output_tokens": 50664,
+    "cache_read_tokens": 14077673,
+    "cache_write_tokens": 515759
+   },
+   "context": {
+    "used_tokens": 282428,
+    "max_tokens": 1000000,
+    "used_at_2117": 282428
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "conductor@CBR.dinis",
+   "id": "session_016CrbJMcK18EPwejc2vhzB5",
+   "title": "cl-6.conductor@CBR.dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T13:54:24.000830Z",
+   "read_at": "2026-12-01T21:16:52Z",
+   "worker_epoch": 2,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 7.62,
+    "input_tokens": 1587,
+    "output_tokens": 71406,
+    "cache_read_tokens": 12169345,
+    "cache_write_tokens": 527461
+   },
+   "context": {
+    "used_tokens": 243211,
+    "max_tokens": 1000000,
+    "used_at_2117": 243211
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "[archived] cl-6.social@SovereignWebsite.dinis (handover 831dc4c; PrompTugal successor started 1 Dec)",
+   "id": "session_016CrbJMyN2aLFYQ5HJR3HqP",
+   "title": "[archived] cl-6.social@SovereignWebsite.dinis (handover 831dc4c; PrompTugal successor started 1 Dec)",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T16:33:40.397252Z",
+   "read_at": "2026-12-01T21:16:25Z",
+   "worker_epoch": 14,
+   "repos": 2,
+   "totals": {
+    "cost_usd": 4.15,
+    "input_tokens": 5406,
+    "output_tokens": 38604,
+    "cache_read_tokens": 11222841,
+    "cache_write_tokens": 656879
+   },
+   "context": {
+    "used_tokens": 189690,
+    "max_tokens": 1000000,
+    "used_at_2117": 176263
+   },
+   "since_2117_utc": {
+    "cost_usd": 1.23,
+    "input_tokens": 1033,
+    "output_tokens": 5052,
+    "cache_read_tokens": 1969958,
+    "cache_write_tokens": 244576
+   },
+   "reset_or_replaced": [
+    "worker epoch 11 to 14",
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "conductor",
+   "id": "session_016CrbJMiN8eUtML9vvvGCVt",
+   "title": "cl-6.conductor@PrompTugal.dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "running",
+   "created_at": "2026-11-26T16:38:45.033255Z",
+   "read_at": "2026-12-01T21:16:25Z",
+   "worker_epoch": 141,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 652.2,
+    "input_tokens": 279811,
+    "output_tokens": 705444,
+    "cache_read_tokens": 715158443,
+    "cache_write_tokens": 61717690
+   },
+   "context": {
+    "used_tokens": 190065,
+    "max_tokens": 1000000,
+    "used_at_2117": 310623
+   },
+   "since_2117_utc": {
+    "cost_usd": 234.03,
+    "input_tokens": 155411,
+    "output_tokens": 268667,
+    "cache_read_tokens": 297064524,
+    "cache_write_tokens": 21067483
+   },
+   "reset_or_replaced": [
+    "context fell 310623 to 190065 since 2117 (compaction or reset)",
+    "worker epoch 96 to 141",
+    "status idle to running since 2117"
+   ],
+   "budget_per_day_usd": 50
+  },
+  {
+   "agent": "place.london",
+   "id": "session_016CrbJKifSCoGBhUJDMMjpN",
+   "title": "cl-6.place.london@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "running",
+   "created_at": "2026-11-26T16:38:47.242070Z",
+   "read_at": "2026-12-01T21:16:25Z",
+   "worker_epoch": 20,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 11.27,
+    "input_tokens": 39447,
+    "output_tokens": 61195,
+    "cache_read_tokens": 22144755,
+    "cache_write_tokens": 2115069
+   },
+   "context": {
+    "used_tokens": 264340,
+    "max_tokens": 1000000,
+    "used_at_2117": 239737
+   },
+   "since_2117_utc": {
+    "cost_usd": 3.45,
+    "input_tokens": 537,
+    "output_tokens": 5017,
+    "cache_read_tokens": 3279080,
+    "cache_write_tokens": 766500
+   },
+   "reset_or_replaced": [
+    "worker epoch 14 to 20",
+    "status idle to running since 2117"
+   ]
+  },
+  {
+   "agent": "conductor-sw@SovereignWebsite.dinis",
+   "id": "session_016CrbJJDDrc1h8iMR8TwXKq",
+   "title": "[ARCHIVED, replaced 26 Nov 16:59] cl-6.conductor-sw@SovereignWebsite.dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T16:39:13.089696Z",
+   "read_at": "2026-12-01T21:16:25Z",
+   "worker_epoch": 1,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 5.96,
+    "input_tokens": 4935,
+    "output_tokens": 67044,
+    "cache_read_tokens": 16857922,
+    "cache_write_tokens": 189112
+   },
+   "context": {
+    "used_tokens": 235968,
+    "max_tokens": 1000000,
+    "used_at_2117": 235968
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": []
+  },
+  {
+   "agent": "data.london",
+   "id": "session_016CrbJMrN6VztFm2YVXmp3b",
+   "title": "cl-6.data.london@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "running",
+   "created_at": "2026-11-26T16:46:02.825470Z",
+   "read_at": "2026-12-01T21:16:25Z",
+   "worker_epoch": 16,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 6.44,
+    "input_tokens": 1184,
+    "output_tokens": 31171,
+    "cache_read_tokens": 10729779,
+    "cache_write_tokens": 1261265
+   },
+   "context": {
+    "used_tokens": 192201,
+    "max_tokens": 1000000,
+    "used_at_2117": 164194
+   },
+   "since_2117_utc": {
+    "cost_usd": 2.72,
+    "input_tokens": 545,
+    "output_tokens": 5496,
+    "cache_read_tokens": 2997502,
+    "cache_write_tokens": 591584
+   },
+   "reset_or_replaced": [
+    "worker epoch 10 to 16",
+    "status idle to running since 2117"
+   ]
+  },
+  {
+   "agent": "observability@dinis",
+   "id": "session_016CrbJMgtqM8V2iwvg4M8BZ",
+   "title": "cl-6.observability@dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T16:47:15.953257Z",
+   "read_at": "2026-12-01T21:16:25Z",
+   "worker_epoch": 15,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 43.51,
+    "input_tokens": 39197,
+    "output_tokens": 145327,
+    "cache_read_tokens": 54266233,
+    "cache_write_tokens": 9136897
+   },
+   "context": {
+    "used_tokens": 430437,
+    "max_tokens": 1000000,
+    "used_at_2117": 284652
+   },
+   "since_2117_utc": {
+    "cost_usd": 5.44,
+    "input_tokens": 24,
+    "output_tokens": 8640,
+    "cache_read_tokens": 3672176,
+    "cache_write_tokens": 1247668
+   },
+   "reset_or_replaced": [
+    "worker epoch 11 to 15"
+   ]
+  },
+  {
+   "agent": "observability-sw@SovereignWebsite.dinis",
+   "id": "session_016CrbJLxxCM4FYbD8NdRvQV",
+   "title": "cl-6.observability-sw@SovereignWebsite.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T16:47:18.418827Z",
+   "read_at": "2026-12-01T21:16:25Z",
+   "worker_epoch": 5,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 2.56,
+    "input_tokens": 601,
+    "output_tokens": 34573,
+    "cache_read_tokens": 5698380,
+    "cache_write_tokens": 411002
+   },
+   "context": {
+    "used_tokens": 161837,
+    "max_tokens": 1000000,
+    "used_at_2117": 154870
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.48,
+    "input_tokens": 8,
+    "output_tokens": 3357,
+    "cache_read_tokens": 538844,
+    "cache_write_tokens": 97868
+   },
+   "reset_or_replaced": [
+    "worker epoch 4 to 5",
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "studio@SovereignWebsite.dinis: Studio for SovereignWebsite",
+   "id": "session_016CrbJJe27HT4pDaUAkSFEi",
+   "title": "cl-6.studio@SovereignWebsite.dinis: Studio for SovereignWebsite",
+   "model": "sonnet",
+   "served_model": "claude-opus-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T16:49:18.132524Z",
+   "read_at": "2026-12-01T21:16:25Z",
+   "worker_epoch": 23,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 75.64,
+    "input_tokens": 7567,
+    "output_tokens": 497473,
+    "cache_read_tokens": 176581141,
+    "cache_write_tokens": 3993614
+   },
+   "context": {
+    "used_tokens": 263804,
+    "max_tokens": 1000000,
+    "used_at_2117": 263804
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [
+    "configured sonnet, served by claude-opus-5-5",
+    "worker epoch 21 to 23",
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "librarian@dinis",
+   "id": "session_016CrbJL9iaXQ1KjPkESLpRK",
+   "title": "cl-6.librarian@dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T16:49:20.423928Z",
+   "read_at": "2026-12-01T21:16:25Z",
+   "worker_epoch": 2,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 0.54,
+    "input_tokens": 39,
+    "output_tokens": 7115,
+    "cache_read_tokens": 1567591,
+    "cache_write_tokens": 78454
+   },
+   "context": {
+    "used_tokens": 106318,
+    "max_tokens": 1000000,
+    "used_at_2117": 106318
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": []
+  },
+  {
+   "agent": "design@dinis",
+   "id": "session_016CrbJN8TyFQTFEyKbVKSXf",
+   "title": "cl-6.design@dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T16:49:22.728635Z",
+   "read_at": "2026-12-01T21:16:25Z",
+   "worker_epoch": 19,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 10.29,
+    "input_tokens": 1203,
+    "output_tokens": 40531,
+    "cache_read_tokens": 14440685,
+    "cache_write_tokens": 2108959
+   },
+   "context": {
+    "used_tokens": 227348,
+    "max_tokens": 1000000,
+    "used_at_2117": 223338
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.71,
+    "input_tokens": 6,
+    "output_tokens": 550,
+    "cache_read_tokens": 515983,
+    "cache_write_tokens": 163379
+   },
+   "reset_or_replaced": [
+    "worker epoch 15 to 19",
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "onboarding@SovereignWebsite.dinis",
+   "id": "session_016CrbJL9nXnBiLGoiXLGM2N",
+   "title": "cl-6.onboarding@SovereignWebsite.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T16:53:45.775971Z",
+   "read_at": "2026-12-01T21:16:25Z",
+   "worker_epoch": 11,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 17.65,
+    "input_tokens": 97,
+    "output_tokens": 37695,
+    "cache_read_tokens": 4604301,
+    "cache_write_tokens": 4201048
+   },
+   "context": {
+    "used_tokens": 424869,
+    "max_tokens": 1000000,
+    "used_at_2117": 389048
+   },
+   "since_2117_utc": {
+    "cost_usd": 2.99,
+    "input_tokens": 4,
+    "output_tokens": 225,
+    "cache_read_tokens": 71913,
+    "cache_write_tokens": 744970
+   },
+   "reset_or_replaced": [
+    "worker epoch 9 to 11",
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "abp",
+   "id": "session_016CrbJLnbr219cU3eVRGxBW",
+   "title": "cl-6.abp@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T16:54:49.083836Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 46,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 75.81,
+    "input_tokens": 25167,
+    "output_tokens": 329093,
+    "cache_read_tokens": 234751298,
+    "cache_write_tokens": 12232869
+   },
+   "context": {
+    "used_tokens": 142767,
+    "max_tokens": 1000000,
+    "used_at_2117": 650931
+   },
+   "since_2117_utc": {
+    "cost_usd": 22.38,
+    "input_tokens": 7587,
+    "output_tokens": 85908,
+    "cache_read_tokens": 77703445,
+    "cache_write_tokens": 3430227
+   },
+   "reset_or_replaced": [
+    "context fell 650931 to 142767 since 2117 (compaction or reset)",
+    "worker epoch 34 to 46"
+   ],
+   "budget_per_day_usd": 25
+  },
+  {
+   "agent": "journalist",
+   "id": "session_016CrbJNYGCQ9RLyq8e7aVU7",
+   "title": "cl-6.journalist@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T16:55:53.512027Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 34,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 74.09,
+    "input_tokens": 36345,
+    "output_tokens": 81744,
+    "cache_read_tokens": 55659415,
+    "cache_write_tokens": 16904781
+   },
+   "context": {
+    "used_tokens": 608364,
+    "max_tokens": 1000000,
+    "used_at_2117": 388091
+   },
+   "since_2117_utc": {
+    "cost_usd": 18.98,
+    "input_tokens": 96,
+    "output_tokens": 16367,
+    "cache_read_tokens": 18817698,
+    "cache_write_tokens": 4234237
+   },
+   "reset_or_replaced": [
+    "worker epoch 28 to 34"
+   ],
+   "budget_per_day_usd": 35
+  },
+  {
+   "agent": "devops",
+   "id": "session_016CrbJK7qgEKhvrRXNs9wCo",
+   "title": "cl-6.devops@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-11-26T16:55:55.727868Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 13,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 4.26,
+    "input_tokens": 1140,
+    "output_tokens": 18717,
+    "cache_read_tokens": 6851094,
+    "cache_write_tokens": 844969
+   },
+   "context": {
+    "used_tokens": 169828,
+    "max_tokens": 1000000,
+    "used_at_2117": 156747
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.9,
+    "input_tokens": 12,
+    "output_tokens": 1070,
+    "cache_read_tokens": 782557,
+    "cache_write_tokens": 203019
+   },
+   "reset_or_replaced": [
+    "worker epoch 10 to 13"
+   ],
+   "budget_per_day_usd": 20
+  },
+  {
+   "agent": "accountant@dinis",
+   "id": "session_016CrbJKYfRDvxNCKWagJ9Sc",
+   "title": "cl-6.accountant@dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T16:55:57.913548Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 2,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 0.56,
+    "input_tokens": 32,
+    "output_tokens": 9591,
+    "cache_read_tokens": 1473220,
+    "cache_write_tokens": 77875
+   },
+   "context": {
+    "used_tokens": 108169,
+    "max_tokens": 1000000,
+    "used_at_2117": 108169
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "devops",
+   "id": "session_016CrbJJVpVCBhFkRqjyY2C9",
+   "title": "[ARCHIVED, started in error 26 Nov 16:58] cl-6.devops@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T16:58:02.594947Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 1,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 0.47,
+    "input_tokens": 23,
+    "output_tokens": 3925,
+    "cache_read_tokens": 974009,
+    "cache_write_tokens": 82315
+   },
+   "context": {
+    "used_tokens": 106722,
+    "max_tokens": 1000000,
+    "used_at_2117": 106722
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [],
+   "budget_per_day_usd": 20
+  },
+  {
+   "agent": "conductor@SovereignWebsite.dinis",
+   "id": "session_016CrbJMEoSe4amZo797Zpta",
+   "title": "cl-6.conductor@SovereignWebsite.dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "archived",
+   "created_at": "2026-11-26T16:59:39.816353Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 17,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 62.3,
+    "input_tokens": 1808,
+    "output_tokens": 88123,
+    "cache_read_tokens": 38338243,
+    "cache_write_tokens": 6606894
+   },
+   "context": {
+    "used_tokens": 579963,
+    "max_tokens": 1000000,
+    "used_at_2117": 579963
+   },
+   "since_2117_utc": {
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [
+    "worker epoch 15 to 17",
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "conductor@SGSend.dinis",
+   "id": "session_016CrbJL9HXMutDbCSwhPb6o",
+   "title": "cl-6.conductor@SGSend.dinis",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "archived",
+   "created_at": "2026-11-27T01:33:29.052422Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 2,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 9.12,
+    "input_tokens": 1430,
+    "output_tokens": 77389,
+    "cache_read_tokens": 26154579,
+    "cache_write_tokens": 291598
+   },
+   "context": {
+    "used_tokens": 355442,
+    "max_tokens": 1000000,
+    "used_at_2117": 355442
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "website@sgit.dinis",
+   "id": "session_016CrbJJBxxMtZtCXzFBB9Nf",
+   "title": "cl-6.website@sgit.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "archived",
+   "created_at": "2026-11-27T01:36:14.045270Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 1,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 0.63,
+    "input_tokens": 1216,
+    "output_tokens": 8280,
+    "cache_read_tokens": 1890009,
+    "cache_write_tokens": 87945
+   },
+   "context": {
+    "used_tokens": 108812,
+    "max_tokens": 1000000,
+    "used_at_2117": 108812
+   },
+   "since_2117_utc": {
+    "cost_usd": -0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "reset_or_replaced": [
+    "status idle to archived since 2117"
+   ]
+  },
+  {
+   "agent": "social",
+   "id": "session_016CrbJKedr1BCfqRXVjqNjh",
+   "title": "cl-6.social@PrompTugal.dinis",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "idle",
+   "created_at": "2026-12-01T00:33:16.838326Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 1,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 1.31,
+    "input_tokens": 1094,
+    "output_tokens": 28170,
+    "cache_read_tokens": 5737439,
+    "cache_write_tokens": 112459
+   },
+   "context": {
+    "used_tokens": 176415,
+    "max_tokens": 1000000,
+    "used_at_2117": null
+   },
+   "since_2117_utc": null,
+   "reset_or_replaced": [
+    "not in the 2117 reading (new session)"
+   ]
+  },
+  {
+   "agent": "homepage (lead, homepage cell)",
+   "id": "session_016CrbJMXdDTctjEP1uK8BNj",
+   "title": "cl-6.homepage@PrompTugal.dinis (lead, homepage cell)",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "idle",
+   "created_at": "2026-12-01T20:58:30.133188Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 2,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 1.9,
+    "input_tokens": 3102,
+    "output_tokens": 16933,
+    "cache_read_tokens": 4758451,
+    "cache_write_tokens": 74760
+   },
+   "context": {
+    "used_tokens": 138642,
+    "max_tokens": 1000000,
+    "used_at_2117": null
+   },
+   "since_2117_utc": null,
+   "reset_or_replaced": [
+    "not in the 2117 reading (new session)"
+   ]
+  },
+  {
+   "agent": "video (lead, video cell)",
+   "id": "session_016CrbJJoEF5W5sDcpX4tMWj",
+   "title": "cl-6.video@PrompTugal.dinis (lead, video cell)",
+   "model": "opus",
+   "served_model": "claude-opus-5-5",
+   "status": "running",
+   "created_at": "2026-12-01T20:58:32.506330Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 1,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "context": {
+    "used_tokens": 0,
+    "max_tokens": 1000000,
+    "used_at_2117": null
+   },
+   "usage_absent": true,
+   "since_2117_utc": null,
+   "reset_or_replaced": [
+    "usage field absent in the record at this read (counted as 0 here, not measured)",
+    "not in the 2117 reading (new session)"
+   ]
+  },
+  {
+   "agent": "higgsfield (video cell, Higgsfield desk)",
+   "id": "session_016CrbJJfRgyAeteFYZzUnwC",
+   "title": "cl-6.higgsfield@PrompTugal.dinis (video cell, Higgsfield desk)",
+   "model": "sonnet",
+   "served_model": "claude-sonnet-5-5",
+   "status": "running",
+   "created_at": "2026-12-01T20:58:34.897429Z",
+   "read_at": "2026-12-01T21:15:58Z",
+   "worker_epoch": 1,
+   "repos": 1,
+   "totals": {
+    "cost_usd": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "context": {
+    "used_tokens": 0,
+    "max_tokens": 1000000,
+    "used_at_2117": null
+   },
+   "usage_absent": true,
+   "since_2117_utc": null,
+   "reset_or_replaced": [
+    "usage field absent in the record at this read (counted as 0 here, not measured)",
+    "not in the 2117 reading (new session)"
+   ]
+  }
+ ]
+}
