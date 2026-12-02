@@ -31,3 +31,7 @@
 ## Session replacements noted at 2026-11-26T18:37Z (from the conductor's notice, 18:37Z; data, not verified by me)
 - Replaced since my 15:54 reading: cl-6.abp (live session_016CrbJLnbr219cU3eVRGxBW), cl-6.devops (session_016CrbJK7qgEKhvrRXNs9wCo), cl-6.journalist (session_016CrbJNYGCQ9RLyq8e7aVU7), and cl-6.conductor (session_016CrbJMiN8eUtML9vvvGCVt since 16:38Z). New: cl-6.place.london (session_016CrbJKifSCoGBhUJDMMjpN), cl-6.data.london (session_016CrbJMrN6VztFm2YVXmp3b).
 - At my next reading (21:13 UTC wake) mark these as reset or replaced, read old and new ids, and keep the old sessions' final totals. The cl-6.maestro sessions.json lists every live id.
+
+## Panel seat (reported at 2026-12-02T13:07Z; not verified by me)
+- cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7) reports that account 6 is in real-time mode (Dinis, 2 Dec about 13:05 UTC) and that a decision panel was approved, where I hold the seat for the cost of each decision. My scheduled wake stays paused; cl-6.decisions wakes me by message with a block. Per block I commit a signed opinion in this home and send cl-6.decisions only the link. When Dinis talks to me directly, I tell the maestro at once with his words and time.
+- No block has arrived yet. Last usage reading: 1 Dec 21:15 UTC (usage-2026-12-01-2115.json); none since, because the wake is paused.

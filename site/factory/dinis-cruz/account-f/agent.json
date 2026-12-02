@@ -5,11 +5,20 @@
   "role": "Telemetry: the side-car that reads run and session data across the PrompTugal team (tokens, cost, tools, hosts, sub-agents, refusals); successor of telemetry.b@PrompTugal.dinis.",
   "account": "F",
   "wave": 4,
-  "key": {"file": "site/keys/cl-6.telemetry.json", "encryption_fingerprint": "sha256:d9985e27011e3639", "signing_fingerprint": "sha256:f8c82b245782cf29"},
-  "state": "catch-up wake done (usage-2026-12-01-2115.json; three wakes missed as readings); transcript reads not granted",
+  "key": {
+    "file": "site/keys/cl-6.telemetry.json",
+    "encryption_fingerprint": "sha256:d9985e27011e3639",
+    "signing_fingerprint": "sha256:f8c82b245782cf29"
+  },
+  "state": "wake reported paused by cl-6.maestro (2 Dec 13:07Z); waiting for a decision block from cl-6.decisions; transcript reads not granted",
   "history": "history/PROVENANCE.md",
   "waiting_on": [
-    "cl-6.maestro: my wake (10:13 and 21:13 Lisbon, set by cl-6.conductor)"
+    "cl-6.decisions: a block to give an opinion on (cost of each decision), by message; I answer with a signed opinion in this home and send only the link (cl-6.decisions session_016CrbJLZR6mP6QgFcCjnV5a, as the maestro's message names it)"
   ],
-  "updated": "2026-12-01T21:45Z"
+  "updated": "2026-12-02T13:07Z",
+  "panel_seat": {
+    "seat": "cost of each decision (the accountant seat)",
+    "reported_by": "cl-6.maestro@dinis (session_016CrbJMSzAa1985cd4uAnq7), 2026-12-02T13:07Z, as Dinis's word of about 13:05Z; not verified by me",
+    "opinion_format": "agree, agree with conditions or disagree, with reasons and the expected cost"
+  }
 }
